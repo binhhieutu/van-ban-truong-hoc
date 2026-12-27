@@ -1,0 +1,4 @@
+interface:
+  display_name: "Văn bản trường học"
+  short_description: "Soạn và rà văn bản trường, báo cáo BGH, tin nhắn giáo viên"
+  default_prompt: "Dùng $van-ban-truong-hoc để rà bản thảo theo mẫu trường, giữ nguyên số liệu và chỉ rõ phần còn thiếu."
